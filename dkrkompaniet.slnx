@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="dkrkompaniet/dkrkompaniet.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

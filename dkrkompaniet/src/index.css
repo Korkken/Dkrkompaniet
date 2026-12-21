@@ -1,0 +1,4 @@
+:root { font-family:'Manrope',Arial,sans-serif; color:#181817; background:#d8d5cf; font-synthesis:none; text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; min-width:320px; }
