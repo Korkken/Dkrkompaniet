@@ -3,7 +3,7 @@ import plugin from '@vitejs/plugin-react';
 
 export default defineConfig({
     plugins: [plugin()],
-    base: 'https://korkken.github.io/Dkrkompaniet/',
+    base: '/Dkrkompaniet/',
     server: {
         port: 64937,
     },
