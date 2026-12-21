@@ -83,16 +83,16 @@ function Service({ number, icon, title, text, featured = false }: { number: stri
 
 function Gallery() {
   const images = [
-    '/pictures/audiimage.jpg',
-    '/pictures/carimage.jpg',
-    '/pictures/image0.jpeg',
-    '/pictures/image0(1).jpeg',
-    '/pictures/image2.jpeg',
-    '/pictures/image2.png',
-    '/pictures/image4.jpeg',
-    '/pictures/reklamimage.png',
-    '/pictures/scaniaimage.jpg',
-    '/pictures/tractorimage.jpg',
+    `${import.meta.env.BASE_URL}pictures/audiimage.jpg`,
+    `${import.meta.env.BASE_URL}pictures/carimage.jpg`,
+    `${import.meta.env.BASE_URL}pictures/image0.jpeg`,
+    `${import.meta.env.BASE_URL}pictures/image0(1).jpeg`,
+    `${import.meta.env.BASE_URL}pictures/image2.jpeg`,
+    `${import.meta.env.BASE_URL}pictures/image2.png`,
+    `${import.meta.env.BASE_URL}pictures/image4.jpeg`,
+    `${import.meta.env.BASE_URL}pictures/reklamimage.png`,
+    `${import.meta.env.BASE_URL}pictures/scaniaimage.jpg`,
+    `${import.meta.env.BASE_URL}pictures/tractorimage.jpg`,
   ]
 
   return <section className="page content-page gallery-section">
