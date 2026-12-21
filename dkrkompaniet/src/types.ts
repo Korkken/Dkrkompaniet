@@ -1,0 +1,1 @@
+export type View = 'home' | 'about' | 'services' | 'gallery' | 'contact'
