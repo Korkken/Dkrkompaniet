@@ -3,7 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches:
-      - main
+      - master
   workflow_dispatch:
 
 permissions:
@@ -28,17 +28,20 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: dkrkompaniet/package-lock.json
 
       - name: Install dependencies
         run: npm ci
+        working-directory: dkrkompaniet
 
       - name: Build
         run: npm run build
+        working-directory: dkrkompaniet
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: dkrkompaniet/dist
 
   deploy:
     environment:
